@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Finaltask</title>
+</head>
+<body>
+    <body>
+
+        <input type="text" placeholder="Search Products" class="search">
+
+        <div class="buttons">
+
+        <button onclick="displayProducts(allProducts)">
+            All
+        </button>
+
+        <button onclick="filterCategory('electronics')">
+            Electronics
+        </button>
+
+        <button onclick="filterCategory('jewelery')">
+            Jewelery
+        </button>
+
+        <button onclick="filterCategory(`men's clothing`)">
+            Men's Clothing
+        </button>
+
+        <button onclick="filterCategory(`women's clothing`)">
+            Women's Clothing
+        </button>
+
+        </div>
+
+        <h1 class="cartCount">Cart : 0</h1>
+
+        <h1 class="total">Total : $0</h1>
+
+        <div class="card"></div>
+        <script src="./script.js"></script>
+        <link rel="stylesheet" href="./style.css">
+</body>
+    
+</body>
+</html>
